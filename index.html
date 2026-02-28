@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kween Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e293b">
+</head>
+<body>
+    <header>
+        <h1>kween Store</h1>
+        <p>Store Inventory Management</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h3>Add New Product</h3>
+            <div class="input-group">
+                <input type="text" id="p-name" placeholder="Item Name">
+                <input type="number" id="p-price" placeholder="Price (₱)" step="0.01">
+                <button class="add-btn" onclick="addProduct()">Add Stock</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Current Inventory</h3>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th style="text-align: right;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventory-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
